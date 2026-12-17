@@ -45,9 +45,7 @@ A one-page Power BI dashboard summarises the analysis: headline KPIs, monthly re
 
 ## Tableau Public dashboard
 
-[Explore the interactive delivery and review dashboard](https://public.tableau.com/views/OlistDeliveryDelaysCustomerReviews/OlistDeliveryDelaysCustomerReviews?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
-This one-page Tableau dashboard compares average review scores across delivery timing groups.
+[Explore the interactive delivery and review dashboard](https://public.tableau.com/views/OlistDeliveryDelaysCustomerReviews/OlistDeliveryDelaysCustomerReviews?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) to compare average review scores across delivery timing groups.
 
 ## Business questions
 1. Which product categories generate the most revenue, and how has revenue trended month by month?
