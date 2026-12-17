@@ -43,6 +43,12 @@ A one-page Power BI dashboard summarises the analysis: headline KPIs, monthly re
 - File: `dashboard/olist_dashboard.pbix` (open with Power BI Desktop on Windows).
 - The dashboard is built from small summary tables exported by the last cells of the notebook (`data/processed/powerbi/`), which are not stored in the repo. The data is already embedded in the `.pbix`, so it opens without them.
 
+## Tableau Public dashboard
+
+[Explore the interactive delivery and review dashboard](https://public.tableau.com/views/OlistDeliveryDelaysCustomerReviews/OlistDeliveryDelaysCustomerReviews?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+This one-page Tableau dashboard compares average review scores across delivery timing groups.
+
 ## Business questions
 1. Which product categories generate the most revenue, and how has revenue trended month by month?
 2. How late are deliveries compared with the estimated date, and does lateness hurt review scores?
